@@ -18,7 +18,7 @@
         <link rel="prev" href="../../RX480E-4/QIACHIP_RX480E-4/">
       
       
-        <link rel="next" href="../../RX480E-868/QIACHIP_RX480E-868/">
+        <link rel="next" href="../../RX480E-4KEY/QIACHIP_RX480E-4KEY/">
       
       
       <link rel="icon" href="../../../images/qiachip-logo.svg">
@@ -1832,6 +1832,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -2161,6 +2165,52 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../RX480E-4KEY/QIACHIP_RX480E-4KEY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    RX480E-4KEY
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../RX480E-MOS/QIACHIP_RX480E-MOS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    RX480E-MOS
+    
+  </span>
+  
+
+      </a>
     </li>
   
 
@@ -2649,8 +2699,8 @@
 <h2 id="product-size">Product Size</h2>
 <p><a class="glightbox" href="../QIACHIP_RX480E-4C_Size_Figure.webp" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="QIACHIP RX480E-4C Size Figure.webp" class="center" loading="lazy" src="../QIACHIP_RX480E-4C_Size_Figure.webp" width="68%" /></a></p>
 <ul>
-<li>Receiver Length (L) x Width (W) x Height (H): 28mm x 12mm x 1mm</li>
-<li>Receiver Pin header pitch: 2.5 mm</li>
+<li>Receiver Length (L) x Width (W) x Height (H): 28mm x 12mm x 5mm</li>
+<li>Receiver Pin header pitch: 2.54 mm</li>
 </ul>
 <h2 id="component-description">Component Description</h2>
 <p><a class="glightbox" href="../QIACHIP_RX480E-4C_Component_Description_Figure.webp" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="QIACHIP RX480E-4C Component Description Figure.webp" class="center" loading="lazy" src="../QIACHIP_RX480E-4C_Component_Description_Figure.webp" width="50%" /></a></p>
@@ -2714,13 +2764,13 @@
 <p>In this mode:</p>
 <ul>
 <li>Press one button on the paired remote control, and the corresponding output pin on the receiver module will continuously output a high-level signal "1".</li>
-<li>Press another button on the paired remote control, and its corresponding output pin will continuously output a high-level signal "1", while the output signal on the previous output pin changes to "0".</li>
+<li>Press another button on the paired remote control, and its corresponding output pin will continuously output a high-level signal "1", while all other output pins output a low-level signal "0".</li>
 </ul>
 <h3 id="how-to-set-latching-mode">How to set latching mode</h3>
 <p><strong>Step 1</strong></p>
 <p>Click the learning button on the receiver module three times. The LED indicator on the receiver module will flash and then stay on, indicating that the receiver has entered pairing mode.</p>
 <p><strong>Step 2</strong></p>
-<p>Press any button on the remote control once. The LED indicator on the receiver module will flash and then remain on, indicating that the latched mode has been successfully set.</p>
+<p>Press any button on the remote control once. The LED indicator on the receiving module will flash and then turn off, indicating that latching mode has been successfully set.</p>
 <h3 id="4-reset-function">(4) Reset function</h3>
 <p>When the RX480E-4C receiver module is reset, all paired transmitters will be unpaired and will no longer be able to control the receiver module.</p>
 <h3 id="how-to-reset">How to reset</h3>
@@ -2779,7 +2829,7 @@ Details of the 433MHz antenna are as follows:</p>
 </tr>
 <tr>
 <td>Size</td>
-<td>28x12x1mm</td>
+<td>28x12x5mm</td>
 </tr>
 </tbody>
 </table>
@@ -2805,7 +2855,7 @@ Details of the 433MHz antenna are as follows:</p>
 </ul>
 <p><strong>Question 2:</strong> Can the four RX480E-4C outputs drive a load directly? How to connect the four outputs to an external transistor or relay?</p>
 <p><strong>Answer:</strong></p>
-<p>We do not recommend connecting the four RX480E-4C outputs to a load directly. They provide high-level signals, and the maximum output current is 10 mA.</p>
+<p>We do not recommend connecting the four RX480E-4C outputs to a load directly. They provide high-level signals, and the output current is 10-20 mA.</p>
 <p>The four outputs need a transistor to increase the current before driving a relay, motor, or other load. This wiring requires basic circuit design knowledge. You can also follow our wiring diagram directly.</p>
 <p><a class="glightbox" href="../../QIACHIP_RX480E_Relay_Wiring_Diagram.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="QIACHIP RX480E transistor and relay wiring diagram" class="center" loading="lazy" src="../../QIACHIP_RX480E_Relay_Wiring_Diagram.png" width="68%" /></a></p>
 <p><strong>Question 3:</strong> Do I need to pair the transmitter and receiver again after a long power outage?</p>
