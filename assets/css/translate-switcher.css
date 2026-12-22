@@ -1,0 +1,76 @@
+/* Header language switcher for translate.js */
+.qiachip-lang {
+  display: flex;
+  align-items: center;
+}
+
+.qiachip-lang__select {
+  position: relative;
+}
+
+.qiachip-lang__trigger {
+  width: auto !important;
+  padding: 0 0.45rem !important;
+  gap: 0.25rem;
+  display: inline-flex !important;
+  align-items: center;
+  border-radius: 0.15rem;
+}
+
+.qiachip-lang__code {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+/* Override Material .md-select hover/focus-within so menu closes immediately after selection */
+.qiachip-lang .qiachip-lang__menu,
+.qiachip-lang__select:hover .qiachip-lang__menu,
+.qiachip-lang__select:focus-within .qiachip-lang__menu {
+  right: 0;
+  left: auto;
+  min-width: 9rem;
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-0.25rem);
+  transition: opacity 0.15s ease, transform 0.15s ease, max-height 0s linear 0.15s;
+}
+
+.qiachip-lang.is-open .qiachip-lang__menu,
+.qiachip-lang.is-open .qiachip-lang__select:hover .qiachip-lang__menu,
+.qiachip-lang.is-open .qiachip-lang__select:focus-within .qiachip-lang__menu {
+  max-height: min(30rem, calc(100vh - 4rem));
+  overflow-y: auto;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition: opacity 0.15s ease, transform 0.15s ease, max-height 0s linear 0s;
+}
+
+.qiachip-lang__item {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0.48rem 0.85rem;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font: inherit;
+  color: inherit;
+}
+
+.qiachip-lang__item.is-active {
+  font-weight: 700;
+  color: var(--md-accent-fg-color);
+}
+
+.qiachip-lang__item.is-active::after {
+  content: "\2713";
+  font-size: 0.75rem;
+}
